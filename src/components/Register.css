@@ -1,0 +1,10 @@
+/* reuse same styles as Login with slight variations */
+.auth-wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; padding: 30px; background: linear-gradient(180deg,#e9f5ff,#f7fbff); }
+.auth-card { width: 420px; text-align:center; }
+.brand { margin: 0; color:#083e77; font-size:28px; font-weight:800; }
+.lead { margin:8px 0 18px; color:#0b63b8; opacity:0.9; }
+.auth-form { display:flex; flex-direction:column; gap:12px; }
+.auth-form input { padding:12px 14px; border-radius:10px; border:1px solid #dfeaf6; outline:none; }
+.btn-primary { background: linear-gradient(90deg,#0b63b8,#1072d0); color:#fff; border:none; padding:12px; border-radius:10px; font-weight:700; cursor:pointer; }
+.small { margin-top:12px; color:#0b63b8; }
+.glass { background: rgba(255,255,255,0.6); border-radius: 14px; box-shadow: 0 8px 30px rgba(11,99,184,0.12); backdrop-filter: blur(6px); padding: 28px; }

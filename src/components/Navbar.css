@@ -1,0 +1,14 @@
+.hc-navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 24px;
+  background: linear-gradient(90deg,#0b63b8, #1072d0);
+  color: white;
+  box-shadow: 0 6px 18px rgba(16, 114, 208, .18);
+}
+.hc-left { display:flex; flex-direction:column; }
+.hc-logo { font-weight:800; font-size:20px; letter-spacing:0.4px; }
+.hc-sub { font-size:12px; opacity:0.9; margin-top:4px; }
+.hc-logout { background:#ff4d4d; border:none; color:white; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600; }
+.hc-logout:hover { opacity:0.95; transform: translateY(-1px); }
